@@ -124,7 +124,7 @@ class DraggableImageManager
 		this.resizingElement.style.width = newWidth + 'px';
 		this.resizingElement.style.height = newHeight + 'px';
 		document.getElementById('Avatar').classList.add('ghost');
-		document.getElementById('ToggleMicrophone').click();s
+		document.getElementById('ToggleMicrophone').click();
 	};
 
 
